@@ -27,7 +27,7 @@ Then select **GitHub Actions** as the Pages source in repository settings.
 
 ## Included files
 
-- `index.html` — the calculator webpage.
+- `index.html` — the calculator webpage: sizing inputs, results, Egypt technology catalogue, and a **Pricing** tab built from every solar price list and offer in Google Drive (RFQ/turnkey offer summary, rate benchmarks with one-click apply to the calculator, 277-item price reference, and a source-document index).
 - `downloads/egypt_pv_quicksizer.xlsx` — companion Excel workbook; linked from the webpage.
 - `.github/workflows/pages.yml` — automatic Pages deployment on pushes to `main`.
 - `.nojekyll` — tells GitHub Pages to serve files as-is.
